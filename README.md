@@ -20,6 +20,7 @@ I love building projects that solve real-world problems and learning new technol
 ---
 
 ## 📂 Projects
+- Moving object detection using pyhton
 - Blood and Plasma Net – Online donation system connecting donors and hospitals  
 
 ---
