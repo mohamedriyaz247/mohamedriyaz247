@@ -34,7 +34,7 @@ I love building projects that solve real-world problems and learning new technol
 
 ## 📫 Contact Me
 - Email: mohamedriyaz247@gmail.com  
-- LinkedIn: [https://www.linkedin.com/in/mohamed-riyaz-277578221](https://www.linkedin.com/in/mohamed-riyaz-277578221)
+- LinkedIn: [https://www.linkedin.com/in/mohamedriyaz247/](https://www.linkedin.com/in/mohamedriyaz247/)
 
 ---
 
